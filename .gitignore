@@ -1,0 +1,19 @@
+# Frontend
+node_modules/
+client/dist/
+.env
+
+# Backend
+target/
+*.log
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Environment files - DO NOT COMMIT
+.env
+.env.*
+client/.env*
+server/.env*
